@@ -28,3 +28,13 @@ A Python project that automates Excel spreadsheet calculations and generates cha
 Developed as a hands-on learning project while following the Python for Beginners course by Programming with Mosh.
 
 [Tutorial](https://youtu.be/_uQrJ0TkZlc)
+
+## Screenshots
+
+### Python Implementation
+
+![Python Implementation](excel%20code.png)
+
+### Excel Output
+
+![Excel Output](excel%20output.png)
